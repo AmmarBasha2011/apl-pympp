@@ -1,20 +1,20 @@
 {
-  "name": "pympp",
-  "package": "pympp",
-  "version": "1.0.0",
-  "title": "مكتبة pympp — مكتبة mpp للغة APL للغة APL",
-  "description": "مكتبة mpp للغة APL. كلمات عربية للغة APL تلف حزمة mpp.",
-  "entry": "pympp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pympp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pympp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pympp"
+ "name": "pympp",
+ "package": "pympp",
+ "version": "1.0.0",
+ "title": "مكتبة pympp للغة APL",
+ "description": "مكتبة mpp للغة APL. كلمات عربية للغة APL تلف حزمة mpp.",
+ "entry": "pympp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pympp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pympp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pympp"
 }
